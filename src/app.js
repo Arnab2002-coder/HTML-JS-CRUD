@@ -73,7 +73,7 @@ function displayProducts(){
 
         li.style.color = "blue";
 
-        li.innerHTML = `${product.name} | ${product.category} | ${product.price}
+        li.innerHTML = `${product.name} | ${product.desc} | ${product.category} | ${product.price}
                        <button onclick="handleEdit(${index})">Edit</button>
                        <button onclick="handleDelete(${index})">Delete</button>`;
         ul.appendChild(li);
