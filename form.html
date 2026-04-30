@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Product Form</title>
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+
+<body>
+
+<form onsubmit="handleSubmit(event)" class="form">
+  <h2>Product Form</h2>
+
+  <label>Product Name</label>
+  <input type="text" name="name" id="name" class="input" onchange="handleChange(event)" />
+  <div id="nameError" class="error"></div>
+
+  <label>Product Description</label>
+  <textarea name="desc" id="desc" class="input" onchange="handleChange(event)"></textarea>
+  <div id="descError" class="error"></div>
+
+  <label>Category</label>
+  <select name="category" id="category" class="input" onchange="handleChange(event)">
+    <option value="">Select Category</option>
+    <option value="electronics">Electronics</option>
+    <option value="clothing">Clothing</option>
+    <option value="food">Food</option>
+  </select>
+  <div id="categoryError" class="error"></div>
+
+  <label>Price</label>
+  <input type="number" name="price" id="price" class="input" onchange="handleChange(event)" />
+  <div id="priceError" class="error"></div>
+
+  <label class="checkbox-label">
+    <input type="checkbox" name="isPublish" id="isPublish" onchange="handleChange(event)" />
+    isPublish
+  </label>
+
+  <button type="submit" class="btn">Submit</button>
+</form>
+
+<div class="listBox">
+  <h3>Product List</h3>
+  <ul id="list"></ul>
+</div>
+
+<script src="./src/app.js"></script>
+
+</body>
+</html>
+
